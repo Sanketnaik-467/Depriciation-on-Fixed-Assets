@@ -37,13 +37,13 @@ The following figures were observed in the TallyPrime Ledger Monthly Summary:
 | **Total** | **₹15,00,000** | **₹2,19,000** | **₹12,81,000** |
 
 ### Building
-<img src="https://github.com/Sanketnaik-467/Depriciation-on-Fixed-Assets/blob/8bbec725bf9ee5a5e5b40bcee3fbf5b48336db30/Building.png" alt="Image Description" width="400">
+<img src="https://github.com/Sanketnaik-467/Depriciation-on-Fixed-Assets/blob/8bbec725bf9ee5a5e5b40bcee3fbf5b48336db30/Building.png" alt="Image Description" width="600">
 
 ### Furniture
-<img src="https://github.com/Sanketnaik-467/Depriciation-on-Fixed-Assets/blob/8bbec725bf9ee5a5e5b40bcee3fbf5b48336db30/Furniture.png" alt="Image Description" width="400">
+<img src="https://github.com/Sanketnaik-467/Depriciation-on-Fixed-Assets/blob/8bbec725bf9ee5a5e5b40bcee3fbf5b48336db30/Furniture.png" alt="Image Description" width="600">
 
 ### Machinery
-<img src="https://github.com/Sanketnaik-467/Depriciation-on-Fixed-Assets/blob/8bbec725bf9ee5a5e5b40bcee3fbf5b48336db30/Machinery.png" alt="Image Description" width="400">
+<img src="https://github.com/Sanketnaik-467/Depriciation-on-Fixed-Assets/blob/8bbec725bf9ee5a5e5b40bcee3fbf5b48336db30/Machinery.png" alt="Image Description" width="600">
 
 ## Impact on Financial Statements
 
